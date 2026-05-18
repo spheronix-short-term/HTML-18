@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flexbox Example</title>
+
+    <style>
+
+        /* Body Styling */
+        body{
+
+            margin:0;
+            padding:0;
+
+            font-family:Arial, sans-serif;
+
+            background-color:#f2f2f2;
+
+        }
+
+        /* Main Container */
+        .container{
+
+            /* Activate Flexbox */
+            display:flex;
+
+            /* Horizontal Alignment */
+            justify-content:center;
+
+            /* Vertical Alignment */
+            align-items:center;
+
+            /* Space Between Items */
+            gap:20px;
+
+            /* Full Screen Height */
+            height:100vh;
+
+            /* Allow Responsive Wrapping */
+            flex-wrap:wrap;
+
+        }
+
+        /* Flex Items */
+        .box{
+
+            width:200px;
+            height:200px;
+
+            background-color:skyblue;
+
+            color:black;
+
+            font-size:25px;
+            font-weight:bold;
+
+            /* Center Text */
+            display:flex;
+
+            justify-content:center;
+            align-items:center;
+
+            border-radius:10px;
+
+            /* Smooth Hover Effect */
+            transition:0.3s;
+
+            cursor:pointer;
+
+        }
+
+        /* Hover Effect */
+        .box:hover{
+
+            background-color:orange;
+
+            transform:scale(1.1);
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Flexbox Container -->
+    <div class="container">
+
+        <!-- Flex Items -->
+        <div class="box">java</div>
+
+        <div class="box">css</div>
+
+        <div class="box">html</div>
+
+        <div class="box">java script</div>
+
+    </div>
+
+</body>
+
+</html>
